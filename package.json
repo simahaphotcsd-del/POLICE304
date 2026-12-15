@@ -1,0 +1,8 @@
+{
+  "name": "duty-roster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ระบบจัดเวรสายตรวจอัตโนมัติ (GitHub Pages + Google Sheets)",
+  "scripts": { "test": "node --test", "serve": "npx --yes http-server docs -p 8080 -c-1" },
+  "license": "UNLICENSED"
+}
