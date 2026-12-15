@@ -1,0 +1,1034 @@
+{
+ "personnel": [
+  {
+   "id": "P001",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 01",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P002",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 02",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P003",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 03",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P004",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 04",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P005",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 05",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P006",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 06",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P007",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 07",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P008",
+   "rank": "ร.ต.ต.",
+   "name": "ตัวอย่าง 08",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P009",
+   "rank": "ส.ต.ท.",
+   "name": "ตัวอย่าง 09",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P010",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 10",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P011",
+   "rank": "ส.ต.ต.",
+   "name": "ตัวอย่าง 11",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P012",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 12",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P013",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 13",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P014",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 14",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P015",
+   "rank": "ส.ต.ท.",
+   "name": "ตัวอย่าง 15",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P016",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 16",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P017",
+   "rank": "ส.ต.ท.",
+   "name": "ตัวอย่าง 17",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P018",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 18",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P019",
+   "rank": "ส.ต.ต.",
+   "name": "ตัวอย่าง 19",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P020",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 20",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P021",
+   "rank": "ส.ต.ท.",
+   "name": "ตัวอย่าง 21",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P022",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 22",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P023",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 23",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P024",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 24",
+   "position": "",
+   "status": "อบรม",
+   "return_date": "",
+   "note": "อบรม (ข้อมูลตัวอย่าง)"
+  },
+  {
+   "id": "P025",
+   "rank": "ส.ต.อ.",
+   "name": "ตัวอย่าง 25",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P026",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 26",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P027",
+   "rank": "ส.ต.ท.",
+   "name": "ตัวอย่าง 27",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P028",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 28",
+   "position": "",
+   "status": "อบรม",
+   "return_date": "",
+   "note": "อบรม (ข้อมูลตัวอย่าง)"
+  },
+  {
+   "id": "P029",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 29",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P030",
+   "rank": "ร.ต.ต.",
+   "name": "ตัวอย่าง 30",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P031",
+   "rank": "จ.ส.ต.",
+   "name": "ตัวอย่าง 31",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P032",
+   "rank": "พ.ต.ท.",
+   "name": "ตัวอย่าง 32",
+   "position": "สวป.(ชส.)สภ.ศรีมหาโพธิ",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P033",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 33",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P034",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 34",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P035",
+   "rank": "ด.ต.",
+   "name": "ตัวอย่าง 35",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P036",
+   "rank": "ร.ต.ต.",
+   "name": "ตัวอย่าง 36",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P037",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 37",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P038",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 38",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P039",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 39",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P040",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 40",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P041",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 41",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P042",
+   "rank": "ร.ต.ต.",
+   "name": "ตัวอย่าง 42",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P043",
+   "rank": "ร.ต.ต.",
+   "name": "ตัวอย่าง 43",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P044",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 44",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P045",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 45",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P046",
+   "rank": "ร.ต.อ.",
+   "name": "ตัวอย่าง 46",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P047",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 47",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P048",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 48",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P049",
+   "rank": "ร.ต.ต.",
+   "name": "ตัวอย่าง 49",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P050",
+   "rank": "ร.ต.อ.",
+   "name": "ตัวอย่าง 50",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P051",
+   "rank": "ร.ต.ท.",
+   "name": "ตัวอย่าง 51",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P052",
+   "rank": "ร.ต.ต.",
+   "name": "ตัวอย่าง 52",
+   "position": "",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P053",
+   "rank": "พ.ต.ท.",
+   "name": "ตัวอย่าง 53",
+   "position": "รอง ผกก.ป.สภ.ศรีมหาโพธิ",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  },
+  {
+   "id": "P054",
+   "rank": "พ.ต.ท.",
+   "name": "ตัวอย่าง 54",
+   "position": "สวป.สภ.ศรีมหาโพธิ",
+   "status": "ปฏิบัติงาน",
+   "return_date": "",
+   "note": ""
+  }
+ ],
+ "units": [
+  {
+   "unit_id": "U01",
+   "p1": "P010",
+   "p2": "P011",
+   "vehicle": "V01",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U02",
+   "p1": "P012",
+   "p2": "P013",
+   "vehicle": "V02",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U03",
+   "p1": "P014",
+   "p2": "P015",
+   "vehicle": "V03",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U04",
+   "p1": "P016",
+   "p2": "P017",
+   "vehicle": "V04",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U05",
+   "p1": "P018",
+   "p2": "P019",
+   "vehicle": "V05",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U06",
+   "p1": "P020",
+   "p2": "P021",
+   "vehicle": "V06",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U07",
+   "p1": "P022",
+   "p2": "P023",
+   "vehicle": "V07",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U08",
+   "p1": "P024",
+   "p2": "P025",
+   "vehicle": "V08",
+   "status": "พักใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U09",
+   "p1": "P026",
+   "p2": "P027",
+   "vehicle": "V09",
+   "status": "ใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U10",
+   "p1": "P028",
+   "p2": "P029",
+   "vehicle": "V10",
+   "status": "พักใช้งาน",
+   "note": ""
+  },
+  {
+   "unit_id": "U11",
+   "p1": "P030",
+   "p2": "P031",
+   "vehicle": "V11",
+   "status": "ใช้งาน",
+   "note": ""
+  }
+ ],
+ "periods": [
+  {
+   "period_id": "2569-12-A",
+   "start": "2026-12-01",
+   "end": "2026-12-15",
+   "signer": "P032",
+   "signer_title": "",
+   "supervisor2": "P032",
+   "supervisor_daily": "P032",
+   "status": "อนุมัติ",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "start": "2026-12-16",
+   "end": "2026-12-31",
+   "signer": "P054",
+   "signer_title": "รอง ผกก.ป.สภ.ศรีมหาโพธิ",
+   "supervisor2": "P054",
+   "supervisor_daily": "P032",
+   "status": "อนุมัติ",
+   "note": ""
+  }
+ ],
+ "assignments": [
+  {
+   "period_id": "2569-12-A",
+   "group": "CAR",
+   "slot": "1",
+   "ref": "P001,P002",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "CAR",
+   "slot": "2",
+   "ref": "P003,P004,P005",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "CAR",
+   "slot": "3",
+   "ref": "P006,P007",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "CAR",
+   "slot": "4",
+   "ref": "P008,P009",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "121",
+   "ref": "U01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "122",
+   "ref": "U02",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "123",
+   "ref": "U03",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "124",
+   "ref": "U04",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "125",
+   "ref": "U05",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "126",
+   "ref": "U06",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "127",
+   "ref": "U07",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "MOTO",
+   "slot": "128",
+   "ref": "U08",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "Z304",
+   "slot": "1",
+   "ref": "U09",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "Z304",
+   "slot": "2",
+   "ref": "COVER:สายตรวจรถยนต์ 20",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "Z304",
+   "slot": "3",
+   "ref": "U10",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "group": "Z304",
+   "slot": "4",
+   "ref": "U11",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "CAR",
+   "slot": "1",
+   "ref": "P001,P002",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "CAR",
+   "slot": "2",
+   "ref": "P003,P004,P005",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "CAR",
+   "slot": "3",
+   "ref": "P006,P007,P029",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "CAR",
+   "slot": "4",
+   "ref": "P008,P009,P025",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "121",
+   "ref": "U09",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "122",
+   "ref": "U01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "123",
+   "ref": "U04",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "124",
+   "ref": "U03",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "125",
+   "ref": "U06",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "126",
+   "ref": "U05",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "127",
+   "ref": "U11",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "MOTO",
+   "slot": "128",
+   "ref": "U07",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "Z304",
+   "slot": "1",
+   "ref": "U02",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "Z304",
+   "slot": "2",
+   "ref": "COVER:สายตรวจรถยนต์ 20",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "Z304",
+   "slot": "3",
+   "ref": "COVER:สายตรวจรถยนต์ 20",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "group": "Z304",
+   "slot": "4",
+   "ref": "COVER:สายตรวจรถยนต์ 20",
+   "note": ""
+  }
+ ],
+ "duties": [
+  {
+   "period_id": "2569-12-A",
+   "duty": "DESK",
+   "order": "P032",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "RADIO",
+   "order": "P033,P034,P035",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "JAIL",
+   "order": "P036,P037,P038",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "PR",
+   "order": "P039",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": "วันทำการ จ.-ศ. เว้นวันหยุด"
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "TAMBON:บ้านทาม",
+   "order": "P040,P041",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "TAMBON:เกาะสมอ",
+   "order": "P042,P043",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "TAMBON:หาดยาง",
+   "order": "P044,P045,P046",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "TAMBON:ประสพโชค",
+   "order": "P047,P048,P049",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-A",
+   "duty": "TAMBON:โคกกระบก",
+   "order": "P050,P051,P052",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "DESK",
+   "order": "P053,P054,P032",
+   "mode": "continuous",
+   "anchor": "2026-12-16",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "RADIO",
+   "order": "P033,P034,P035",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "JAIL",
+   "order": "P036,P037,P038",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "PR",
+   "order": "P039",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": "วันทำการ จ.-ศ. เว้นวันหยุด"
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "TAMBON:บ้านทาม",
+   "order": "P040,P041",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "TAMBON:เกาะสมอ",
+   "order": "P042,P043",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "TAMBON:หาดยาง",
+   "order": "P044,P045,P046",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "TAMBON:ประสพโชค",
+   "order": "P047,P048,P049",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  },
+  {
+   "period_id": "2569-12-B",
+   "duty": "TAMBON:โคกกระบก",
+   "order": "P050,P051,P052",
+   "mode": "continuous",
+   "anchor": "2026-12-01",
+   "note": ""
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2026-12-05",
+   "name": "วันคล้ายวันพระบรมราชสมภพ ร.9 / วันพ่อแห่งชาติ (เสาร์)"
+  },
+  {
+   "date": "2026-12-07",
+   "name": "วันหยุดชดเชยวันพ่อแห่งชาติ"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "วันรัฐธรรมนูญ"
+  },
+  {
+   "date": "2026-12-31",
+   "name": "วันสิ้นปี"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "วันขึ้นปีใหม่"
+  }
+ ],
+ "config": [
+  {
+   "key": "CYCLE_PATTERN",
+   "value": "4-1-2;4-1-2;3-4-1;3-4-1;2-3-4;2-3-4;1-2-3;1-2-3"
+  },
+  {
+   "key": "CYCLE_ANCHOR",
+   "value": "2026-12-01"
+  },
+  {
+   "key": "CYCLE_MODE",
+   "value": "continuous"
+  },
+  {
+   "key": "UNIT_CALLSIGNS",
+   "value": "1:121,122;2:123,124;3:125,126;4:127,128"
+  },
+  {
+   "key": "STATION",
+   "value": "สภ.ศรีมหาโพธิ"
+  }
+ ],
+ "texts": [
+  {
+   "key": "CAR_NOTES",
+   "text": "โดยมอบหมายให้ {{SUP_DAILY}} ควบคุม กำกับ ดูแลการปฏิบัติหน้าที่ของร้อยเวร ๒๐ ในแต่ละวัน\n๑. เส้นทางในการตรวจ: (ใส่ข้อความเส้นทางตามที่หน่วยกำหนด)\n๒. การออกตรวจแต่ละครั้ง ให้แจ้งศูนย์วิทยุสื่อสารทราบทุกครั้ง\n๓. ให้ {{SUP2}} ควบคุม กำกับดูแลการปฏิบัติฯ อีกชั้นหนึ่ง"
+  },
+  {
+   "key": "MOTO_NOTES",
+   "text": "๑. ให้สายตรวจรถจักรยานยนต์ทุกสายถือปฏิบัติตามเส้นทางที่กำหนด (ข้อความตัวอย่าง)\n๒. ให้ {{SUP2}} รับผิดชอบและควบคุม กำกับ ดูแลการปฏิบัติฯ อีกชั้นหนึ่ง"
+  },
+  {
+   "key": "Z304_NOTES",
+   "text": "โดยมอบหมายให้ {{SUP_DAILY}} ควบคุม กำกับ ดูแลการปฏิบัติหน้าที่ในแต่ละวัน\n๑. เส้นทางในการตรวจ: (ข้อความตัวอย่าง)\n๒. ให้ {{SUP2}} รับผิดชอบและควบคุม กำกับ ดูแลการปฏิบัติฯ อีกชั้นหนึ่ง"
+  }
+ ]
+}

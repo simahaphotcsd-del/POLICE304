@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ระบบจัดเวรสายตรวจ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <nav class="rail" aria-label="เมนูหลัก">
+    <div class="brand"><b>จัดเวรสายตรวจ</b><span id="mode"></span></div>
+    <button data-view="schedule" class="on">ตารางเวร</button>
+    <button data-view="people">กำลังพลและหน่วย</button>
+    <button data-view="periods">งวดเวร</button>
+    <button data-view="connect">เชื่อมต่อข้อมูล</button>
+  </nav>
+  <main id="main" tabindex="-1"><p class="muted pad">กำลังโหลดข้อมูล…</p></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/render.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
